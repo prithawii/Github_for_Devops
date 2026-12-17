@@ -1,4 +1,4 @@
-git init
+git init ( initializes a new Git repository in the current folder)
 git status
 git add . (adds all files to staged)
 git commit -m .github/testing.py (staged to version contrl system vcs)
