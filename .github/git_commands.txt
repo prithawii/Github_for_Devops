@@ -2,5 +2,5 @@ git init
 git status
 git add . (adds all files to staged)
 git commit -m .github/testing.py (staged to version contrl system vcs)
-git rm .github/testing.py ()
+git rm --cached .github/testing.py (to make the file untracked )
 git restore .github/testing.py
