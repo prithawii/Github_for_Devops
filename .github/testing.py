@@ -1,0 +1,1 @@
+print("kya hal chal dosto,kaise ho sab log")
